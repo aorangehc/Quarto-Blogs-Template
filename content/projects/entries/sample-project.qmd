@@ -1,0 +1,20 @@
+---
+title: "Project Template: Retrieval-Augmented QA"
+date: 2025-01-10
+categories: [projects, nlp]
+description: "A short template for documenting a project with goals, stack, and results."
+---
+
+## Goal
+Build a lightweight RAG pipeline for domain FAQs.
+
+## Stack
+- Python, FAISS, and a small embedding model
+- FastAPI for serving
+
+## Results
+- Latency under 200ms on CPU
+- ~0.82 answer acceptance in internal eval
+
+
+![The same SVG asset is reused here.](../../assets/quarto-diagram.svg)

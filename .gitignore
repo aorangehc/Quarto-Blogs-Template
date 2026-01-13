@@ -1,0 +1,14 @@
+.DS_Store
+.quarto/
+site/
+backup/
+
+**/.ipynb_checkpoints/
+*.log
+
+/.quarto/
+**/*.quarto_ipynb
+
+.quarto/
+
+docs/

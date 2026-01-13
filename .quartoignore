@@ -1,0 +1,7 @@
+docs/
+docs2/
+backup/
+tmp/
+site/
+.git/
+.DS_Store

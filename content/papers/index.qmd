@@ -1,0 +1,12 @@
+---
+title: "<span class=\"lang-en\">Papers</span><span class=\"lang-zh\">论文</span>"
+listing:
+  contents: entries
+  sort: "date desc"
+  type: default
+  categories: true
+  page-size: 12
+  image-height: 140px
+---
+
+Paper reviews, reading notes, and reproductions.

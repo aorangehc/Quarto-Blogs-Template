@@ -1,0 +1,15 @@
+---
+title: "<span class=\"lang-en\">Learning Notes</span><span class=\"lang-zh\">学习笔记</span>"
+listing:
+  contents:
+    - lesson1/entries
+    - lesson2/entries
+    - lesson3/entries
+  sort: "date desc"
+  type: default
+  categories: true
+  page-size: 12
+  image-height: 140px
+---
+
+Course notes and long-form study summaries.

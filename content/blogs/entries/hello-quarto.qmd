@@ -1,0 +1,13 @@
+---
+title: "Hello, Quarto"
+date: 2025-01-12
+categories: [notes, quarto]
+image: "../../assets/quarto-diagram.svg"
+description: "A short example post written in QMD with an embedded image."
+---
+
+This post is written in `.qmd` and rendered by Quarto.
+
+![](../../assets/quarto-diagram.svg){fig-alt="A simple Quarto pipeline diagram." fig-cap="Static site pipeline: source files to HTML output."}
+
+You can mix Markdown with code blocks and callouts when needed.

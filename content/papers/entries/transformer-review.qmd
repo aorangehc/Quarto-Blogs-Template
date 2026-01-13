@@ -1,0 +1,14 @@
+---
+title: "Paper Review: Attention Is All You Need"
+date: 2025-01-09
+categories: [papers, transformers]
+description: "A concise summary of the Transformer architecture and its key ideas."
+---
+
+## Key Ideas
+- Multi-head self-attention replaces recurrence
+- Positional encodings preserve order
+- Residual connections and layer norms stabilize training
+
+## Notes
+This is a placeholder review. Replace with your full notes.

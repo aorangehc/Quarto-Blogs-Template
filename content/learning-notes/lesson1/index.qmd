@@ -1,0 +1,12 @@
+---
+title: "lesson1"
+listing:
+  contents: entries
+  sort: "date desc"
+  type: default
+  categories: true
+  page-size: 12
+  image-height: 140px
+---
+
+lesson1.

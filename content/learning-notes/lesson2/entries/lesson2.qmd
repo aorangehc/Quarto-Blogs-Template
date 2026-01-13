@@ -1,0 +1,11 @@
+---
+title: "lesson2"
+date: 2025-01-07
+categories: [learning-notes, lesson2]
+description: "lesson2."
+---
+
+lesson2.
+
+
+![](../../../assets/quarto-diagram.svg){fig-alt="A simple Quarto pipeline diagram." fig-cap="Static site pipeline: source files to HTML output."}
